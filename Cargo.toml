@@ -1,0 +1,28 @@
+[package]
+name = "sigmaos-findfs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS component: findfs — find a filesystem by label or UUID (util-linux port)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-findfs"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "filesystem"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_findfs"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+libc = "0.2"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

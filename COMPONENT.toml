@@ -1,0 +1,15 @@
+[component]
+name = "sigmaos-findfs"
+kind = "cli_tool"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+description = "findfs — find a filesystem by label or UUID (util-linux port)"
+
+[contract]
+provides = ["findfs", "filesystem-lookup"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "cargo test: 2 lib + 7 CLI tests green; 48-invocation differential vs util-linux 2.41.3 byte-identical incl. live LABEL/UUID resolution"
+next_milestone = "publish to GitHub; registry + wiki sync"
