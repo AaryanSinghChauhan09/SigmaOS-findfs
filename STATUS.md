@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-findfs
+# STATUS — SigmaOS-findfs
 
 - **Status**: Implemented (Beta)
 - **Upstream**: util-linux 2.41.3 `misc-utils/findfs.c` port
