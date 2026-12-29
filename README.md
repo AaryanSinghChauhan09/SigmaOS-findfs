@@ -1,4 +1,4 @@
-# SigmaOS-findfs
+# SigmaOS-SigmaOS-findfs
 
 Find a filesystem by label or UUID — a faithful Rust port of
 util-linux 2.41.3 `findfs(8)`.

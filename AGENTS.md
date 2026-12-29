@@ -1,4 +1,4 @@
-# AGENTS.md — findfs
+# AGENTS.md — SigmaOS-findfs
 
 ## Build & Test
 
