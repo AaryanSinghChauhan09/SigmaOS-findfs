@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-findfs"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_findfs" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-findfs" \
         "${STAGE}/usr/bin/sigmaos-findfs"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-findfs/copyright"
