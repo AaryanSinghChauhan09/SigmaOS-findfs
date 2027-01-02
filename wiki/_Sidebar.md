@@ -1,6 +1,7 @@
 ## SigmaOS-findfs
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-findfs — Development Plan
 - [findfs_Wiki](findfs_Wiki.md) — SigmaOS-findfs Component Wiki
 
 ## Fleet
